@@ -74,6 +74,7 @@ To try the whole thing on one Windows PC without touching your network, see
 6. [Day-2: patch, deploy, roll back](docs/day2.md)
 7. [Migrating from the legacy RPM PXE setup](docs/migrating-from-legacy-pxe.md)
 8. [DISA STIG: hardened images, finding map, evidence](docs/stig/README.md)
+9. [Hosts that follow a supply-chain target store](docs/supply-chain-target.md)
 
 ## License
 
