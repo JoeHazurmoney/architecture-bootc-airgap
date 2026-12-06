@@ -2,6 +2,9 @@
 
 The whole lifecycle is four playbooks. Nobody needs to type `bootc` on a host.
 
+If a host's image arrives through an air-gapped supply chain, into a target
+enclave's own registry, see [supply-chain-target.md](supply-chain-target.md).
+
 ```text
  base image refreshed (mirrored)       image_patch.yml          image_promote.yml
  or Containerfile change      ───▶  build → lint → RPM diff ───▶  :testing ──▶ :stable
